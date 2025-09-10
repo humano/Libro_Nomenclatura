@@ -1,0 +1,71 @@
+# Archivos de sistema
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Archivos temporales de editores
+*~
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Archivos de compilación y output
+*.pdf
+*.docx
+*.epub
+*.mobi
+/output/
+/build/
+/dist/
+
+# Archivos de datos sensibles
+/recursos/datos/raw/
+/recursos/datos/personal/
+*.secret
+*.key
+
+# Archivos de trabajo temporal
+/borrador/
+/temp/
+/scratch/
+
+# Archivos de respaldo
+*.bak
+*.backup
+*-backup-*
+
+# Archivos de log
+*.log
+
+# Node modules si usamos herramientas JS
+node_modules/
+npm-debug.log*
+
+# Python si usamos scripts de análisis
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+env/
+venv/
+
+# Archivos específicos del proyecto
+/recursos/entrevistas-raw/
+/recursos/datos-confidenciales/
+
+# Archivos grandes de medios
+*.mp4
+*.avi
+*.mov
+*.wmv
+*.flv
+*.webm
+
+# Excepciones (archivos que SÍ queremos trackear)
+!recursos/imagenes/mapas-historicos/
+!recursos/datos/publicos/
